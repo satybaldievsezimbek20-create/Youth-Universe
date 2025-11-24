@@ -1,0 +1,28 @@
+body{
+    background-color: lightgrey;
+}
+.container{
+    max-width: 1100;
+    margin: auto;
+}
+.group{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 80px;
+}
+.btn{
+    border: none;
+    border-radius: 10px;
+    width: 200px;
+    height: 60px;
+    cursor: pointer;
+    font-size: 25px;
+    font-weight: 600;
+    background-color: rgb(77,71,71);
+    color: white;
+}
+.box{
+    display: flex;
+    gap: 35px;
+}
